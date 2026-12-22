@@ -1,5 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480">
-  <rect width="480" height="480" fill="#e4dfd6"/>
-  <circle cx="240" cy="182" r="84" fill="#3b3833"/>
-  <path d="M72 480c0-104 75-178 168-178s168 74 168 178z" fill="#77716a"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="FC monogram">
+  <rect width="480" height="480" fill="#231e1a"/>
+  <circle cx="240" cy="240" r="210" fill="none" stroke="#3c342e" stroke-width="2"/>
+  <path d="M126 152h86v21h-63v38h53v20h-53v57h-23z" fill="#f7f3ec"/>
+  <path d="M354.5 174.5A68 68 0 1 0 354.5 265.5L337.4 250.1A45 45 0 1 1 337.4 189.9Z" fill="#f7f3ec"/>
+  <rect x="208" y="320" width="64" height="5" rx="2.5" fill="#a8402f"/>
 </svg>

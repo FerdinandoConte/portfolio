@@ -1,79 +1,161 @@
 {
   "$schema": "./content.schema.json",
   "language": "en",
-  "name": "Ada Example",
-  "headline": "Frontend developer who likes fast, accessible web pages",
+  "name": "Ferdinando Conte",
+  "headline": "MSc AI & CS @ Politecnico di Milano · Founder & CEO @ Truecop S.R.L.",
   "photo": {
     "src": "assets/avatar.svg",
-    "alt": "Ada Example's avatar: a simple drawing of a head and shoulders in two shades of grey"
+    "alt": "Ferdinando Conte's monogram: minimalist FC initials in warm cream with an ink-red accent rule on dark charcoal"
   },
-  "pitch": "I build small, fast websites that everyone can use, and I explain every choice in plain words.",
+  "pitch": "I bridge theoretical AI, optimization, and systems engineering — from embodied robotics and Rust tooling to production automation.",
   "highlights": [
-    { "text": "Every page I look after scores 100 for accessibility in Lighthouse" },
-    { "text": "Five years of teaching maths: I make technical choices easy to follow" },
-    { "text": "Two open-source projects on GitHub", "url": "https://github.com/octocat" }
+    {
+      "text": "1st place, Mosaico Physical Education Vol. 1 — SO Claus voice-driven SO-101 arm",
+      "url": "https://github.com/FerdinandoConte/so101-voice-manipulation"
+    },
+    {
+      "text": "Winner, ETH Zürich Colosseum Idearum 2026 (ORIQX Track) — 1.9–7.2× cryptanalysis speedup",
+      "url": "https://github.com/FerdinandoConte/pareto-crypto-routing"
+    },
+    {
+      "text": "Founder & CEO of Truecop S.R.L. since 2019 · Former competitive Laser Class sailor",
+      "url": "https://github.com/FerdinandoConte"
+    }
   ],
   "availability": {
-    "text": "Open to junior frontend roles from January 2027.",
-    "actionLabel": "Write to me",
-    "actionUrl": "mailto:ada@example.com"
+    "text": "Open to research collaborations, MSc thesis opportunities, and engineering challenges.",
+    "actionLabel": "Email me",
+    "actionUrl": "mailto:conteferdinando1201@gmail.com"
   },
-  "location": { "city": "Milan", "country": "Italy", "timeZone": "Europe/Rome" },
+  "location": {
+    "city": "Milan",
+    "country": "Italy",
+    "timeZone": "Europe/Rome"
+  },
   "languages": [
-    { "name": "English", "level": "native" },
-    { "name": "Italian", "level": "B2" }
+    { "name": "Italian", "level": "native" },
+    { "name": "English", "level": "C1" }
   ],
   "bio": [
-    "I build small, fast websites and the tools around them. Before I wrote code, I taught maths, so I still enjoy explaining things simply.",
-    "This is a sample portfolio of a fictional person. Replace it with your own story."
+    "I'm a Master's student in Computer Science and Engineering – Artificial Intelligence at Politecnico di Milano, following my BSc in Computer and Automation Engineering at Politecnico di Bari (104/110, Merit-based Scholarship for academic excellence). Alongside my studies, I am the Founder & CEO of Truecop S.R.L. (since 2019), directing retail operations, supplier relations, corporate infrastructure, and building automated end-to-end e-commerce software.",
+    "My work spans embodied AI and voice-driven robotics, low-latency Rust display streaming, quantum/HPC workload routing, multi-agent active learning, applied statistics, and operations research. I am an active member of the PoliMi Data Science Association and a former competitive Laser Class sailor (Circolo della Vela Bari, European and World Championship levels)."
+  ],
+  "stats": [
+    { "value": "2×", "label": "hackathon winner in 2026" },
+    { "value": "13", "label": "ACT policies in SO Claus" },
+    { "value": "8", "label": "featured open-source projects" },
+    { "value": "2019", "label": "founded Truecop S.R.L." }
   ],
   "projects": [
     {
-      "title": "Tide Tables",
-      "description": "A tiny web app that shows today's tides for a chosen harbour, built with plain HTML, CSS and JavaScript.",
-      "github": "https://github.com/octocat/Hello-World"
+      "title": "SO Claus — Voice-Driven SO-101 Manipulation",
+      "description": "An LLM voice agent (ElevenLabs Agents) plans spoken requests as a queue of short skills executed by 13 ACT policies on a real SO-101 robotic arm, paired with a SmolVLA fine-tune and MuJoCo digital twin. Built in 48 hours by team FunCatsEast.",
+      "outcome": "1st of 10 teams (67 pts vs 51/49) at Mosaico Physical Education Vol. 1 (Milan, Nov 2026), including the +5 bonus for the most qualified data (911 episodes, 3 h 54 min).",
+      "stack": "Python 3.13, LeRobot 0.7, ACT, SmolVLA, ElevenLabs Agents, MuJoCo",
+      "github": "https://github.com/FerdinandoConte/so101-voice-manipulation"
     },
     {
-      "title": "Reading Log",
-      "description": "A static site that lists the books I read, generated from one JSON file.",
-      "github": "https://github.com/octocat/Spoon-Knife",
-      "url": "https://octocat.github.io/Spoon-Knife/"
+      "title": "Vetro — Low-Latency Android Extended Monitor",
+      "description": "Turns an Android tablet into a real extended monitor for Windows 11 at native resolution (2960×1848) and up to 120 Hz, with 10-finger touch and pen input, QR-code pairing, and mutual TLS over QUIC.",
+      "outcome": "Pre-release M1: measured ≈19–20 ms p50 (36–52 ms p99) capture-to-render over Wi-Fi; 0 frames sent on a still desktop; 0.80 ms p50 input injection.",
+      "stack": "Rust, Kotlin (Android), QUIC/mTLS, GPU H.264/HEVC, FFmpeg, Windows VDD",
+      "github": "https://github.com/FerdinandoConte/vetro"
+    },
+    {
+      "title": "Pareto Crypto Routing",
+      "description": "Hardware-agnostic cryptanalysis router built in 24 hours on top of the uniqx SDK to distribute period finding, discrete logarithm, and lattice analysis workloads across CPU, GPU, and QPU backends.",
+      "outcome": "Winner, ORIQX Track at ETH Zürich Colosseum Idearum 2026: 1.9× speedup on discrete log (0.54 s to 0.28 s), 7.2× avg. speedup across 7 test cases, zero accuracy loss.",
+      "stack": "Python, Jupyter Notebook, uniqx SDK, CPU/GPU/QPU routing",
+      "github": "https://github.com/FerdinandoConte/pareto-crypto-routing"
+    },
+    {
+      "title": "Socrates — Active Learning Agent",
+      "description": "Multi-agent active learning coaching platform developed for GDG Hackathon 2026. Five subsystems handle semantic mind mapping, Socratic questioning, Feynman voice evaluation, adaptive Delta scoring, and peer matching.",
+      "outcome": "Split-screen study prototype with an interactive pitch deck and demo video hosted on GitHub Pages.",
+      "stack": "Python 3.11+, LangGraph, LangChain, Streamlit, Pydantic, ElevenLabs",
+      "github": "https://github.com/FerdinandoConte/Socrates-GDG-Hackathon-2026",
+      "url": "https://ferdinandoconte.github.io/Socrates-GDG-Hackathon-2026/pitch/index.html"
+    },
+    {
+      "title": "Arabica Quality Prediction",
+      "description": "Applied Statistics MSc project at Politecnico di Milano (team Guardiani della Gaussiana) comparing logistic regression, XGBoost, and random forests on 1,311 Coffee Quality Institute Arabica lots under a leakage-free pipeline.",
+      "outcome": "Best agronomic test AUPRC 0.44 (random baseline 0.08; 4–5× lift) across 1,240 cleaned lots; isolated and documented 3 sources of leakage.",
+      "stack": "Python, scikit-learn, XGBoost, SMOTE-NC, SHAP, pytest",
+      "github": "https://github.com/FerdinandoConte/arabica-quality-prediction"
+    },
+    {
+      "title": "Drone Routing Optimization",
+      "description": "Column Generation and Mixed-Integer Programming (Set Cover) solver for 3D building inspection under energy and battery constraints, jointly choosing the ground base station and minimum-time drone trips.",
+      "outcome": "Solves 64-waypoint (1 h battery) and 696-waypoint (6 h battery) building instances with Dijkstra shortest paths, 2-opt local search, and 3D Matplotlib plots.",
+      "stack": "Python, python-mip (CBC), Dijkstra, Column Generation, Matplotlib",
+      "github": "https://github.com/FerdinandoConte/drone-routing-optimization"
+    },
+    {
+      "title": "Shopify Supplier Sync Orchestrator",
+      "description": "Production Node.js automation synchronizing multi-supplier B2B wholesale inventory into a Shopify footwear storefront every 6 hours, with SKU whitelisting, stock-depth rules, dynamic supplier scoring, and order routing.",
+      "outcome": "Automated end-to-end dropshipping pipeline with dry-run simulation and 20+ unit and integration test files orchestrated via scheduled GitHub Actions.",
+      "stack": "Node.js, Shopify Admin REST API, JWT/API Key Auth, GitHub Actions",
+      "github": "https://github.com/FerdinandoConte/shopify-supplier-sync-orchestrator"
+    },
+    {
+      "title": "Who's That Pokémon? — Voice-Acted Silhouette Game",
+      "description": "Mobile-first static web game featuring all 493 Pokémon of Generations I–IV with friend-recorded voice cries cleaned via a custom audio pipeline, 5 distinct themes and layouts, Web Audio SFX, and an online Hall of Fame.",
+      "outcome": "Zero-cost live deployment on GitHub Pages + Cloud Firestore Spark plan, backed by unit tests, independent ffmpeg audio checks, and Playwright E2E tests.",
+      "stack": "Vanilla JS (ES Modules), HTML/CSS, Web Audio API, Firestore, Playwright, Python/ffmpeg",
+      "github": "https://github.com/FerdinandoConte/whos-that-pokemon",
+      "url": "https://ferdinandoconte.github.io/whos-that-pokemon/"
     }
   ],
   "links": [
-    { "label": "GitHub", "url": "https://github.com/octocat" },
-    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ada-example" },
-    { "label": "Email", "url": "mailto:ada@example.com" }
+    { "label": "GitHub", "url": "https://github.com/FerdinandoConte" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ferdinando-conte/" },
+    { "label": "Email", "url": "mailto:conteferdinando1201@gmail.com" }
   ],
   "cv": {
     "experience": [
       {
-        "role": "Junior Frontend Developer",
-        "organization": "Example Studio",
-        "start": "2024",
-        "end": "present",
-        "summary": "Build and maintain marketing sites; brought every page to a Lighthouse accessibility score of 100."
-      },
-      {
-        "role": "Maths Teacher",
-        "organization": "Example Secondary School",
+        "role": "Founder & CEO",
+        "organization": "Truecop S.R.L.",
         "start": "2019",
-        "end": "2024",
-        "summary": "Taught maths to students aged 11 to 16 and ran the after-school coding club."
+        "end": "present",
+        "summary": "Direct retail operations, supplier relations, corporate infrastructure, and build automated end-to-end e-commerce software."
       }
     ],
     "education": [
       {
-        "title": "Web Development Bootcamp",
-        "organization": "Example Academy",
-        "year": "2023"
+        "title": "MSc Computer Science and Engineering – Artificial Intelligence",
+        "organization": "Politecnico di Milano"
       },
       {
-        "title": "BSc Mathematics",
-        "organization": "Example University",
-        "year": "2018"
+        "title": "BSc Computer and Automation Engineering (104/110, Merit-based Scholarship)",
+        "organization": "Politecnico di Bari"
       }
     ],
-    "skills": ["HTML", "CSS", "JavaScript", "Accessibility", "Git"]
+    "skills": [
+      "Python",
+      "Rust",
+      "JavaScript",
+      "Node.js",
+      "C++",
+      "C",
+      "SQL",
+      "PyTorch",
+      "LeRobot",
+      "MuJoCo",
+      "SmolVLA",
+      "LangGraph",
+      "LangChain",
+      "ElevenLabs",
+      "scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "Deep Reinforcement Learning",
+      "Operations Research (MIP & CG)",
+      "Docker",
+      "Playwright",
+      "GitHub Actions",
+      "REST APIs",
+      "Linux"
+    ]
   }
 }

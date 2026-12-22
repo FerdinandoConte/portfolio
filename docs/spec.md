@@ -1,27 +1,22 @@
 # Site spec
 
-Written by the Analyst from: interview. This is the spec of the sample person, Ada Example, who is fictional. The Analyst role replaces it with yours.
+Site spec for **Ferdinando Conte** (`https://ferdinandoconte.github.io/portfolio/`).
 
 ## Who
-Ada Example, frontend developer who likes fast, accessible web pages.
+Ferdinando Conte — MSc AI & CS @ Politecnico di Milano, Founder & CEO @ Truecop S.R.L.
 
 ## For whom
-Recruiters and teams hiring a junior frontend developer.
+Recruiters, engineering leaders, researchers, and collaborators.
 
 ## What a visitor should do
-Look at the projects on GitHub, then write an email.
+Explore verified open-source projects on GitHub, review live demos, and reach out via email or LinkedIn.
 
 ## Language
 English (en).
 
 ## Sections
-- Bio: two paragraphs.
-- Projects: two.
-- Links: GitHub, LinkedIn, email.
-- CV: experience, education and skills.
-
-## Left out on purpose
-Nothing.
-
-## Later
-A blog, as an optional module.
+- Bio: monogram, headline, pitch, highlights, availability, facts, and two bio paragraphs.
+- Stats: four verified highlights (`2×` hackathon winner in 2026, `13` ACT policies in SO Claus, `8` featured open-source projects, `2019` founded Truecop S.R.L.).
+- Projects: eight verified repositories with outcomes, stacks, GitHub links, and live GitHub Pages links where available.
+- Links: GitHub, LinkedIn, Email.
+- CV: experience, education, and skills.
